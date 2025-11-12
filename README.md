@@ -1,6 +1,6 @@
 # ⟐Sync.one
 
-**Adaptive Metabolic Interface v3.0**  
+**Adaptive Metabolic Interface v3.4.0**  
 A gamified personal health and wellness app that syncs with your real life. Track, improve, and evolve — one sync at a time.
 
 ---
