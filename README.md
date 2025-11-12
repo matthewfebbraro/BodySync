@@ -1,4 +1,4 @@
-# BodySync - CURRENTLY IN DEVELOPMENT
+# ⟐Sync.one
 
 **Adaptive Metabolic Interface v3.0**  
 A gamified personal health and wellness app that syncs with your real life. Track, improve, and evolve — one sync at a time.
@@ -13,6 +13,12 @@ A gamified personal health and wellness app that syncs with your real life. Trac
 - Unlock Hidden Glyphs (12+ themes & backgrounds)
 - Gender-based Holographic Avatar
 - Change Theme Colors & Background Images
+
+### ExpSync System
+- Experience Point Overview
+- ExpStore (Unlock Customizables)
+- ExpLevels (Multipliers & Progression)
+- Sync with Friends via ExpSync
 
 ### SyncSimulator
 - In-depth TDEE Calculator
@@ -38,12 +44,15 @@ A gamified personal health and wellness app that syncs with your real life. Trac
 - 7-Day Active TDEE Averaging
 - Vitamin & Mineral Breakdown
 
-### SyncReport & SyncAnalysis
+### SyncSnapshot & SyncAnalysis
 - Visual Trends & Graphs
 - Pattern Recognition & Insights
 
 ### Daily Motivation
 - Morning In-App Sync Notifications
+
+### Nighthawk Mode
+- 3AM Date Offset for Night Owls
 
 ---
 
@@ -75,21 +84,12 @@ A gamified personal health and wellness app that syncs with your real life. Trac
 - Grocery List Builder
 - Earn XP for Completing Tasks
 
-### Nighthawk Mode
-- 3AM Date Offset for Night Owls
-
-### ExpSync System
-- Experience Point Overview
-- ExpStore (Unlock Customizables)
-- ExpLevels (Multipliers & Progression)
-- Sync with Friends via ExpSync
-
 ---
 
 ## Tech Stack
 - React Native + Expo
 - TypeScript
-- Cloudflare D1 Database
+- AetherPulse.one Database
 - Zustand Global State
 - Custom-built SyncLoop Engine
 
